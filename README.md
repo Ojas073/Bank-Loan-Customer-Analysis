@@ -1,4 +1,4 @@
-# 🏦 Bank Loan Customer Portfolio & Credit Risk Analysis
+# 🏦 Bank Loan Customer & Credit Risk Analysis
 
 An end-to-end **Banking & Credit Risk Analytics** project analyzing **10,000 customer loan records** totaling **₹8.45 Billion** in funded loans. Built using **Microsoft Excel**, **MySQL**, and **Power BI** to evaluate disbursement drivers, credit-grade default escalation, revolving credit exposure, and payment mode risk.
 
